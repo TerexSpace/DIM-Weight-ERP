@@ -11,24 +11,16 @@ tags:
   - discrete-event simulation
 authors:
   - name: Almas Ospanov
-    orcid: 0000-0000-0000-0001
+    orcid: 0009-0004-3834-130X
     affiliation: 1
     corresponding: true
-  - name: Pedro J. Alonso
-    orcid: 0000-0000-0000-0002
-    affiliation: 2
-  - name: Ainur Zhumadillayeva
-    orcid: 0000-0000-0000-0003
-    affiliation: 1
 affiliations:
-  - name: Department of Information Systems, [Your University]
+  - name: School of Software Engineering, Astana IT University
     index: 1
-  - name: Faculty of Business and Economics, [Partner Institution]
-    index: 2
 date: 2025-11-27
 bibliography: paper.bib
-repository: https://github.com/yourusername/dim-weight-erp
-archive_doi: 10.5281/zenodo.XXXXXXX
+repository: https://github.com/TerexSpace/DIM-Weight-ERP.git
+archive_doi: 10.5281/zenodo.17738530
 ---
 
 ## Summary
